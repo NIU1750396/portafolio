@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Oriol Pons — Fotografía</title>
+<style>
+body{margin:0;background:#111;color:#eee;font:16px system-ui,sans-serif}
+h1{text-align:center;font-weight:300;letter-spacing:.2em;margin:48px 16px 32px}
+main{columns:3 320px;column-gap:12px;padding:0 12px;max-width:1600px;margin:auto}
+a img{display:block;width:100%;height:auto;margin-bottom:12px}
+dialog{border:0;padding:0;background:none;max-width:96vw;max-height:96vh;cursor:zoom-out}
+dialog img{display:block;max-width:96vw;max-height:96vh}
+dialog::backdrop{background:#000e}
+</style>
+<h1>ORIOL PONS</h1>
+<main></main>
+<dialog><img alt=""></dialog>
+<script>
+// Orden y descripción de las fotos: edita esta lista
+const fotos=[
+["10","Vendedor de hierbas en una medina"],["08","Vía Láctea"],["05","Edificio de esquina bajo cielo azul"],
+["03","Metro en movimiento, estación Congrés"],["06","Puesto de naranjas"],["04","Lago de montaña"],
+["07","Estatua y columnata"],["02","Motos en la carretera"],["09","Tejados al atardecer"],["01","Mandíbula entre matorrales"]];
+const d=document.querySelector('dialog'),big=d.querySelector('img');
+for(const [n,alt] of fotos){
+  const a=document.createElement('a');a.href=`fotos/${n}.jpg`;
+  a.innerHTML=`<img src="fotos/${n}-s.jpg" alt="${alt}">`;
+  a.onclick=e=>{e.preventDefault();big.src=a.href;big.alt=alt;d.showModal()};
+  document.querySelector('main').append(a);
+}
+d.onclick=()=>d.close();
+</script>
