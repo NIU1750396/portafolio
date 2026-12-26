@@ -18,9 +18,9 @@ dialog::backdrop{background:#000e}
 <script>
 // Orden y descripción de las fotos: edita esta lista
 const fotos=[
-["10","Vendedor de hierbas en una medina"],["03","Metro en movimiento, estación Congrés"],["06","Puesto de naranjas"],["11","Vía Láctea en tonos cálidos"],
-["05","Edificio de esquina bajo cielo azul"],["04","Lago de montaña"],
-["07","Estatua y columnata"],["02","Motos en la carretera"],["01","Mandíbula entre matorrales"]];
+["10","Vendedor de hierbas en una medina"],["04","Lago de montaña"],["24","Troncos apilados"],["11","Vía Láctea en tonos cálidos"],["27","Excursionistas en la cima a contraluz"],
+["25","Cruces blancas en un cementerio militar"],["26","Puerta dorada con mosaico"],["07","Estatua y columnata"],["03","Metro en movimiento, estación Congrés"],
+["02","Motos en la carretera"],["05","Edificio de esquina bajo cielo azul"],["06","Puesto de naranjas"],["01","Mandíbula entre matorrales"]];
 const d=document.querySelector('dialog'),big=d.querySelector('img');
 for(const [n,alt] of fotos){
   const a=document.createElement('a');a.href=`fotos/${n}.jpg`;
